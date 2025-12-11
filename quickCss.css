@@ -1,0 +1,108 @@
+/* Help and Checkpoint Button */
+[href="https://support.discord.com"],
+[aria-label="Checkpoint"],
+/* Nitro & Shop Tabs in Home Page */
+:has(> * > * > [data-list-item-id^="private-channels-uid"][data-list-item-id$="nitro"]),
+:has(> * > [data-list-item-id^="private-channels-uid"][data-list-item-id$="shop"]),
+/* Gift Nitro Button */
+button[aria-label="Send a gift"],
+/* Server Boost in Server Context Menu */
+#guild-header-popout-premium-subscribe,
+/* Server Boost Banner */
+.container__0d0f9,
+/* Server Booster Popup */
+button:has([class^="boosterBadge"]),
+/* Screen Sharing Quality Info */
+[class^="perksDemoContainer"],
+/* SETTINGS */
+/* Nitro Icons */
+[class^="nitroWheel"],
+[class^="nitroIcon"],
+[class^="premiumOptionContainer"] svg,
+/* Family Center */
+[data-list-item-id="settings-sidebar___family_center_sidebar_item"],
+/* Profiles */
+li:has(> .option_edf440 > .gifGrid_edf440),
+.clickable_faf576,
+.container__8279f,
+[class^="premiumFeatureBorder"],
+[class*="upsell"],
+/* Billing Section */
+[aria-label="Billing Settings"],
+/* Voice & Video */
+[class^="newBackgroundTooltipContainer"],
+[aria-labelledby="Soundboard"] [class^="categorySubGroup"],
+.display-none {
+  display: none;
+}
+
+:has(> [data-settings-sidebar-item^="vencord"])::before {
+  content: "Vencord";
+  color: var(--text-muted);
+  margin: var(--space-8) var(--space-8) var(--space-4);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2857142857142858;
+}
+
+[data-settings-sidebar-item="vencord_main_panel"] [class^="itemContent"] > div {
+  font-size: 0;
+} [data-settings-sidebar-item="vencord_main_panel"] [class^="itemContent"] > div::after {
+  content: "General";
+  font-size: 16px;
+}
+
+.clickable_d28e10 {
+  pointer-events: none;
+}
+
+ul.optionsList_edf440 {
+  display: block;
+} ul.optionsList_edf440 li div {
+  aspect-ratio: 2/1;
+}
+
+.container_a1d343 .defaultColor__4bd52 {
+  font-size: 0;
+} .container_a1d343 .defaultColor__4bd52::after {
+  content: "Create your own custom theme to make Discord uniquely yours.";
+  font-size: 14px;
+}
+
+.subtext__67a11 {
+  font-size: 0;
+} .subtext__67a11::after {
+  content: "Make Discord yours.";
+  font-size: 14px;
+}
+
+.selectionGroup__6b52d:nth-of-type(2) .subtext__3e443 {
+  font-size: 0;
+} .selectionGroup__6b52d:nth-of-type(2) .subtext__3e443::after {
+  content: "Change the Discord in-app icon.";
+  font-size: 14px;
+}
+
+.editor__2a891 .subtext__3e443 {
+  font-size: 0;
+} .editor__2a891 .subtext__3e443::after {
+  content: "Change the Discord in-app icon.";
+  font-size: 14px;
+}
+
+[aria-label="Channels"], [aria-label="Direct Messages"] {
+  height: unset !important;
+  padding-bottom: 16px;
+}
+
+[class^="privateChannelsHeaderContainer"] {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+[class^="privateChannelsHeaderContainer"] span {
+  text-transform: none;
+  color: var(--channels-default);
+}
